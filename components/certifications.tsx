@@ -57,7 +57,7 @@ export default function Certifications({
                         Certifications will be added soon.
                     </p>
                 ) : (
-                    <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-2">
                         {certifications.map((certificate) => (
                             <li key={certificate.id} className="min-w-0">
                                 <article
