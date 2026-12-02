@@ -37,7 +37,16 @@ const certifications: Certification[] = [
         image: "/certifications/node_js.png",
         credentialUrl: "/certifications/certificate-3.pdf",
         skills: ["Node js", "Express js"],
+    }, {
+        id: "certificate-4",
+        title: "postgreSQL Complete Course",
+        issuer: "Academind",
+        date: "december 2026",
+        image: "/certifications/postgreSQL.png",
+        credentialUrl: "/certifications/certificate-4.pdf",
+        skills: ["postgreSQL", "mySQL"],
     },
+
 ];
 
 export default function CertificationsPage() {
